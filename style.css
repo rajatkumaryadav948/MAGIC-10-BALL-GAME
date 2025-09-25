@@ -1,0 +1,89 @@
+ body {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     background: linear-gradient(to left, #5188ed, #f84c4c);
+     font-family: Arial, sans-serif;
+     color: white;
+     flex-direction: column;
+     text-align: center;
+ }
+
+ h1 {
+    color: #000;
+    text-decoration: underline;
+    font-weight: bolder;
+     margin-bottom: 20px;
+ }
+
+ input {
+     padding: 10px;
+     width: 250px;
+     border-radius: 5px;
+     border: none;
+     margin-bottom: 15px;
+     font-size: 16px;
+ }
+
+ .ball {
+     width: 150px;
+     height: 150px;
+     border-radius: 50%;
+     background: black;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 18px;
+     font-weight: bold;
+     box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+     margin: 20px 0;
+     padding: 10px;
+     text-align: center;
+     transition: transform 0.3s;
+ }
+
+ /* Ball Animation */
+ .shake {
+     animation: shake 0.5s;
+ }
+
+ @keyframes shake {
+     0% {
+         transform: translate(0, 0) rotate(0);
+     }
+
+     25% {
+         transform: translate(-5px, 0) rotate(-5deg);
+     }
+
+     50% {
+         transform: translate(5px, 0) rotate(5deg);
+     }
+
+     75% {
+         transform: translate(-5px, 0) rotate(-5deg);
+     }
+
+     100% {
+         transform: translate(0, 0) rotate(0);
+     }
+ }
+
+ button {
+     background: linear-gradient(135deg, #6a11cb, #2575fc);
+     color: white;
+     padding: 12px 30px;
+     font-size: 18px;
+     font-weight: bold;
+     border: none;
+     border-radius: 50px;
+     cursor: pointer;
+     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+     transition: all .3s ease;
+     letter-spacing: 1px;
+ }
+
+ button:hover {
+     background: #36d1dc;
+ }
